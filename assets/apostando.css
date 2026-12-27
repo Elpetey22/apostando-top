@@ -524,3 +524,14 @@ html body .ap-afil-k { flex: 0 0 auto; padding: 4px 8px; border: 1px solid #C9D1
 html body .ap-afil b { flex: 1; }
 html body .ap-afil i { font-style: normal; color: #C8FF2E; font-size: 22px; }
 html body .ap-afil-legal { margin: 6px 0 0 !important; font: 500 13px/1.4 'IBM Plex Sans Condensed', sans-serif !important; color: #4A5262 !important; }
+
+/* 27/12: en pantallas táctiles, sin efectos de hover (evita el "doble toque" de iOS en botones y filas) */
+@media (hover: none) {
+  html body a.ap-btn:hover, html body a.ap-btn:active { transform: none !important; box-shadow: none !important; }
+  html body .ap-row:hover { background: transparent !important; box-shadow: none !important; }
+  html body .ap-tick:hover > div { animation-play-state: running !important; }
+}
+/* Resultado final */
+html body .ap-final { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; margin: 0 0 18px; padding: 14px 18px; background: #C8FF2E; color: #0A0F1C; border-radius: 4px; }
+html body .ap-final b { font: 800 28px/1.05 'Barlow Condensed', sans-serif; text-transform: uppercase; }
+html body .ap-final span { font: 600 16px/1.4 'IBM Plex Sans Condensed', sans-serif; color: #10151F; }
