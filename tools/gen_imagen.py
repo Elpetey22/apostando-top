@@ -168,11 +168,11 @@ html,body{{width:1200px;height:630px;overflow:hidden;background:#0A0F1C;color:#f
 .bg:after{{content:"";position:absolute;left:50%;top:50%;width:230px;height:230px;margin:-115px 0 0 -115px;border:2px solid rgba(255,255,255,.14);border-radius:50%}}
 .bg i{{position:absolute;inset:0;background:radial-gradient(70% 90% at 50% 45%,transparent 30%,rgba(10,15,28,.85) 100%)}}
 .top{{position:absolute;left:0;right:0;top:22px;text-align:center;font:700 20px/1 Plex,sans-serif;letter-spacing:4px;text-transform:uppercase;color:#DCE2EE}}
-.team{{position:absolute;top:56px;width:460px;text-align:center}}
-.team.h{{left:24px}} .team.a{{right:24px}}
+.team{{position:absolute;top:48px;width:480px;text-align:center}}
+.team.h{{left:12px}} .team.a{{right:12px}}
 .sh{{width:306px;height:356px;filter:drop-shadow(0 10px 18px rgba(0,0,0,.55))}}
-.nm{{margin-top:6px;font-family:Barlow,sans-serif;font-weight:800;font-style:italic;text-transform:uppercase;line-height:.95;
-  white-space:nowrap;overflow:hidden;padding:0 4px}}
+.nm{{margin-top:6px;font-family:Barlow,sans-serif;font-weight:800;font-style:italic;text-transform:uppercase;line-height:.92;
+  white-space:normal;overflow:hidden;padding:0 4px;text-wrap:balance}}
 .mid{{position:absolute;left:50%;top:196px;width:240px;margin-left:-120px;text-align:center}}
 .vs{{font-family:Barlow,sans-serif;font-weight:800;font-style:italic;font-size:92px;line-height:1;color:#C8FF2E;text-shadow:0 4px 14px rgba(0,0,0,.6)}}
 .when{{margin-top:14px;font-weight:700;font-size:22px;line-height:1.3;color:#fff}}
@@ -189,9 +189,9 @@ html,body{{width:1200px;height:630px;overflow:hidden;background:#0A0F1C;color:#f
 <div class="team a">{ash}<div class="nm">{away}</div></div>
 <div class="foot"><div class="tag">{tag}</div><div class="cta">{cta}<b>→</b></div></div>
 <script>
-var a=document.querySelectorAll(".nm");var s=50;a.forEach(function(x){{x.style.fontSize=s+'px'}});
-function over(){{return [].some.call(a,function(x){{return x.scrollWidth>x.clientWidth+1}})}}
-while(over()&&s>30){{s-=2;a.forEach(function(x){{x.style.fontSize=s+'px'}});}}
+var a=document.querySelectorAll(".nm");var s=72;a.forEach(function(x){{x.style.fontSize=s+'px'}});
+function over(){{return [].some.call(a,function(x){{var lh=parseFloat(getComputedStyle(x).lineHeight);return x.scrollWidth>x.clientWidth+1||x.scrollHeight>lh*2+4||x.getBoundingClientRect().bottom>536}})}}
+while(over()&&s>34){{s-=2;a.forEach(function(x){{x.style.fontSize=s+'px'}});}}
 var w=document.querySelector('.when');var ws=22;while(w.scrollWidth>w.clientWidth+1&&ws>15){{ws--;w.style.fontSize=ws+'px';}}
 var c=document.querySelector('.cta');var t=document.querySelector('.tag');var cs=23;
 while(c.getBoundingClientRect().left<t.getBoundingClientRect().right+24&&cs>15){{cs--;c.style.fontSize=cs+'px';}}
