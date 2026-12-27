@@ -478,3 +478,6 @@ html body .entry-content strong, html body .entry-content b { font-weight: 600; 
 html body .ap-band .ap-kicker { letter-spacing: 0.14em; text-transform: uppercase; font: 700 13px / 1 "IBM Plex Sans Condensed", sans-serif !important; }
 
 html body .ap-band small, html body .ap-band span:not(.ap-chip) { color: rgb(182, 192, 210) !important; }
+/* 27/12: ajustes en la ficha y la cancha (primer cambio publicado desde el repo) */
+html body .ap-band p.ap-band-foot { color: #B6C0D2 !important; font: 500 15px/1.4 'IBM Plex Sans Condensed', sans-serif !important; }
+html body .ap-pitch p.ap-pitch-form { font: 700 13px/1 'IBM Plex Sans Condensed', sans-serif !important; letter-spacing: .06em; text-transform: uppercase; color: #FFFFFF !important; }
