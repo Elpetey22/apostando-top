@@ -11,3 +11,5 @@
 - Nunca escudos oficiales, imitaciones que se confundan con ellos ni fotos de jugadores.
 - Nada de publicidad o promoción de apuestas en contenido en portugués (Brasil).
 - No guardar contraseñas, tokens ni claves en el repo: es público.
+- Los visitantes que ya entraron pueden tardar hasta unas 12 h en ver un cambio (caché del navegador de jsDelivr); los nuevos lo ven apenas se purga.
+- Snippets de WordPress relacionados: 15 "Diseño desde GitHub (loader)"; 10 y 11 guardan solo la parte PHP; 13 y 14 son respaldos inactivos del diseño anterior.
