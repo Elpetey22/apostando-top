@@ -1,0 +1,480 @@
+/* apostando.top: identidad visual "noche de partido". Lo carga wordpress/loader-snippet.php vía jsDelivr. */
+:root { --ap-bg: #F2EEE4; --ap-night: #141414; --ap-green: #0B6B3A; --ap-line: #D6CFBF; --ap-mute: #55524B; --ap-ink: #141414; --ap-ink2: #2C2A26; --np-serif: 'Newsreader',Georgia,serif; --np-sans: 'IBM Plex Sans Condensed','Arial Narrow',sans-serif; }
+
+html { background: rgb(242, 238, 228); }
+
+body { background: rgb(242, 238, 228); color: rgb(20, 20, 20); font-family: var(--np-serif); font-size: 18px; }
+
+::selection { background: rgb(255, 199, 44); color: rgb(20, 20, 20); }
+
+a { text-underline-offset: 3px; }
+
+h1, h2, h3, .entry-title, .ap-home-head h1, .ap-feat h2, .ap-latest, .ap-team h3, .ap-band-team b, .ap-time b, .ap-band-time b, .ap-dato strong, .ap-day-bar span { font-weight: 800; letter-spacing: -0.02em; text-transform: none; font-style: normal; font-family: var(--np-serif) !important; }
+
+.site-header { border-bottom: 1px solid rgb(20, 20, 20); box-shadow: rgb(20, 20, 20) 0px 5px 0px -4px; background: rgb(242, 238, 228) !important; }
+
+.main-navigation, .main-navigation .main-nav ul li a, .menu-toggle { background: none !important; color: rgb(20, 20, 20) !important; }
+
+.site-content, .inside-article, .generate-columns .inside-article, .separate-containers .inside-article, .separate-containers .site-main > * { background: none !important; }
+
+.separate-containers .inside-article { padding: 0px !important; border: 0px !important; box-shadow: none !important; }
+
+.site-main { max-width: 1040px; }
+
+.ap-home { padding: 0px 18px; }
+
+.ap-home-head { border-bottom: 1px solid rgb(20, 20, 20); padding: 22px 0px 10px; margin-bottom: 22px; }
+
+.ap-home-head h1 { font-size: clamp(34px, 5vw, 56px); line-height: 1; }
+
+.ap-home-head p { font-family: var(--np-sans); font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ap-mute); }
+
+.ap-feat { border-radius: 0px; padding: 0px 0px 22px; border-bottom: 1px solid rgb(20, 20, 20); background: none !important; color: rgb(20, 20, 20) !important; }
+
+.ap-feat .ap-kicker { display: none; }
+
+.ap-feat h2 { font-size: clamp(30px, 4.4vw, 48px); line-height: 1.02; }
+
+.ap-feat h2 a { color: rgb(20, 20, 20) !important; }
+
+.ap-feat-lead { font-size: 19px; line-height: 1.5; max-width: 62ch; color: rgb(44, 42, 38) !important; }
+
+.ap-btn { border-radius: 2px; font-family: var(--np-sans); text-transform: uppercase; letter-spacing: 0.08em; font-size: 15px; align-self: flex-start; padding: 0px 22px; transition: background 0.25s cubic-bezier(0.2, 0.8, 0.2, 1); background: rgb(20, 20, 20) !important; color: rgb(242, 238, 228) !important; }
+
+.ap-btn:hover { background: rgb(11, 107, 58) !important; }
+
+.ap-how { background: none; border-top: 0px; border-right: 0px; border-left: 0px; border-image: none; border-bottom: 1px solid var(--ap-line); border-radius: 0px; padding: 12px 0px; }
+
+.ap-how span { background: none; color: rgb(11, 107, 58); border: 1px solid rgb(11, 107, 58); border-radius: 2px; font-family: var(--np-sans); }
+
+.ap-how p { font-family: var(--np-sans); font-size: 15px; }
+
+.ap-day { border: 0px; border-radius: 0px; background: none; margin-top: 18px; }
+
+.ap-day-bar { padding: 0px 0px 6px; border-bottom: 3px double rgb(20, 20, 20); background: none !important; }
+
+.ap-day-bar span { transform: none; padding: 0px; font-size: 22px; background: none !important; color: rgb(20, 20, 20) !important; }
+
+.ap-row { border-top: 0px; border-bottom: 1px solid var(--ap-line); padding: 14px 0px; background: none; }
+
+.ap-row:hover .ap-teams > span:not(.ap-meta) { text-decoration: underline; }
+
+.ap-time b { font-weight: 700; font-size: 28px; letter-spacing: 0px; font-variant-numeric: tabular-nums; font-family: var(--np-sans) !important; }
+
+.ap-time small, .ap-teams .ap-meta { font-family: var(--np-sans); font-size: 13px; }
+
+.ap-teams > span { font-family: var(--np-serif); font-size: 19px; font-weight: 700; color: rgb(20, 20, 20); }
+
+.ap-shield { display: none; }
+
+.ap-chip { border-radius: 2px; font-family: var(--np-sans); text-transform: uppercase; letter-spacing: 0.06em; font-size: 11px; padding: 2px 7px; background: none !important; color: rgb(11, 107, 58) !important; border: 1px solid !important; }
+
+.ap-chip.is-conf { background: rgb(255, 199, 44) !important; color: rgb(20, 20, 20) !important; border-color: rgb(255, 199, 44) !important; }
+
+.ap-latest { font-size: 30px; border-top: 6px solid rgb(20, 20, 20); padding-top: 10px; margin-top: 34px; }
+
+.generate-columns .inside-article, body.home .site-main > article, body.blog .site-main > article { box-shadow: none !important; border-radius: 0px !important; }
+
+.post-image img { border-radius: 0px; }
+
+.blog .entry-title, .home .entry-title { font-size: 24px; line-height: 1.12; }
+
+.blog .entry-title a, .home .entry-title a { color: rgb(20, 20, 20); }
+
+.blog .entry-summary p, .home .entry-summary p { font-size: 16px; color: rgb(44, 42, 38); }
+
+.entry-meta, .blog .entry-meta, .home .entry-meta, .single .entry-meta { font-family: var(--np-sans); color: var(--ap-mute); }
+
+.single .entry-title { font-size: clamp(32px, 4.6vw, 52px); line-height: 1.04; }
+
+.single .entry-content { font-size: 19px; line-height: 1.6; }
+
+.single .entry-content h2 { font-size: 28px; border-top: 1px solid rgb(20, 20, 20); padding-top: 12px; margin-top: 1.6em; text-transform: none; }
+
+.ap-lead { font-family: var(--np-serif); font-size: 22px; font-weight: 500; line-height: 1.45; }
+
+.ap-band { border-width: 6px 0px 1px; border-style: solid none; border-color: rgb(20, 20, 20) currentcolor; border-image: none; border-radius: 0px; padding: 14px 0px; background: none !important; color: rgb(20, 20, 20) !important; }
+
+.ap-band .ap-kicker { color: rgb(11, 107, 58); font-family: var(--np-sans); letter-spacing: 0.12em; }
+
+.ap-band-team b { color: rgb(20, 20, 20); font-size: 26px; }
+
+.ap-band-time b { font-weight: 700; font-size: 54px; letter-spacing: 0px; font-variant-numeric: tabular-nums; font-family: var(--np-sans) !important; }
+
+.ap-band-time small, .ap-band-foot { color: rgb(85, 82, 75) !important; font-family: var(--np-sans); }
+
+.ap-band .ap-chip { border-color: currentcolor !important; }
+
+.ap-team { background: none; border-width: 1px 0px 0px; border-style: solid none none; border-color: rgb(20, 20, 20) currentcolor currentcolor; border-image: none; border-radius: 0px; padding: 12px 0px; }
+
+.ap-team h3 { font-size: 22px; }
+
+.ap-form { background: none; color: rgb(11, 107, 58); border: 1px solid rgb(11, 107, 58); border-radius: 2px; font-family: var(--np-sans); }
+
+.ap-seg { background: none; border: 1px solid rgb(20, 20, 20); border-radius: 2px; padding: 3px; }
+
+.ap-seg button { border-radius: 1px; font-family: var(--np-sans); text-transform: uppercase; letter-spacing: 0.06em; color: rgb(20, 20, 20); }
+
+.ap-seg button[aria-pressed="true"] { background: rgb(20, 20, 20); color: rgb(242, 238, 228); }
+
+.ap-pitch { border-radius: 2px; background-color: rgb(14, 90, 49); }
+
+.ap-pl i { background: rgb(242, 238, 228) !important; color: rgb(20, 20, 20) !important; border-color: rgb(20, 20, 20) !important; font-family: var(--np-sans) !important; }
+
+.ap-pl.is-away i { background: rgb(255, 199, 44) !important; }
+
+.ap-pl b { font-family: var(--np-sans); font-weight: 700; border-radius: 1px; background: rgba(20, 20, 20, 0.82) !important; }
+
+.ap-pl em { border-radius: 1px; font-family: var(--np-sans); }
+
+.ap-pitch:not([hidden]) .ap-pl { animation: 0.55s cubic-bezier(0.16, 1, 0.3, 1) 0s 1 normal both running apIn; }
+
+.ap-pitch .ap-line:nth-child(2) .ap-pl { animation-delay: 0.04s; }
+
+.ap-pitch .ap-line:nth-child(3) .ap-pl { animation-delay: 0.09s; }
+
+.ap-pitch .ap-line:nth-child(4) .ap-pl { animation-delay: 0.14s; }
+
+.ap-pitch .ap-line:nth-child(5) .ap-pl { animation-delay: 0.19s; }
+
+.ap-pitch .ap-line:nth-child(6) .ap-pl { animation-delay: 0.24s; }
+
+@keyframes apIn { 
+  0% { opacity: 0; transform: translateY(18px) scale(0.92); }
+  100% { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ap-pitch:not([hidden]) .ap-pl { animation: 0.3s ease-out 0s 1 normal both running apFade; }
+  @keyframes apFade { 
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+}
+
+.ap-dato { border-width: 3px 0px 1px; border-style: double none solid; border-color: rgb(20, 20, 20) currentcolor; border-image: none; border-radius: 0px; padding: 14px 0px; background: none !important; }
+
+.ap-dato strong { color: rgb(11, 107, 58); font-size: 22px; }
+
+.ap-note, .ap-sources { font-family: var(--np-sans); font-size: 15px; }
+
+.post-navigation a { font-family: var(--np-serif); text-transform: none; letter-spacing: 0px; font-weight: 700; color: rgb(20, 20, 20); }
+
+.site-footer, .site-info { font-family: var(--np-sans); background: rgb(20, 20, 20) !important; color: rgb(242, 238, 228) !important; }
+
+.site-info a { color: rgb(255, 199, 44); }
+
+.ap-feat a.ap-btn, .ap-feat a.ap-btn:visited { color: rgb(242, 238, 228) !important; }
+
+.ap-feat a.ap-btn:hover { color: rgb(242, 238, 228) !important; }
+
+.ap-feat, .ap-how, .ap-day, .ap-row, .ap-empty, .ap-team, .ap-band, .ap-dato { background: none !important; box-shadow: none !important; }
+
+.ap-how, .ap-day { border-left: 0px !important; border-right: 0px !important; border-top: 0px !important; border-radius: 0px !important; }
+
+.ap-mast { margin: 0px; }
+
+.ap-mast a { font-family: var(--np-serif); font-weight: 800; font-size: 34px; letter-spacing: -0.03em; text-decoration: none; line-height: 1; color: rgb(20, 20, 20) !important; }
+
+.ap-mast a span { color: rgb(11, 107, 58); }
+
+@media (max-width: 768px) {
+  .ap-mast a { font-size: 28px; }
+}
+
+.single .entry-content p, .single .entry-content li, .ap-feat-lead, .blog .entry-summary p, .home .entry-summary p { font-family: var(--np-serif) !important; }
+
+.ap-band, .ap-dato, .ap-team, .ap-feat { border-left: 0px !important; border-right: 0px !important; border-radius: 0px !important; }
+
+.ap-team { border-bottom: 0px !important; }
+
+.ap-pitch, .ap-seg { margin-left: auto !important; margin-right: auto !important; }
+
+.ap-pitch { background-color: rgb(14, 90, 49) !important; }
+
+:root { --n0: #0A0F1C; --n1: #111A2C; --n2: #1B2742; --lime: #C8FF2E; --paper: #F4F2EC; --ink: #10151F; --mute: #5B6475; --disp: 'Barlow Condensed','IBM Plex Sans Condensed',sans-serif; }
+
+body { background: var(--paper) !important; }
+
+.site-header { background: var(--n0) !important; border-bottom: 3px solid var(--lime) !important; }
+
+.main-navigation, .main-navigation ul ul { background: var(--n0) !important; }
+
+.main-navigation .main-nav ul li a, .menu-toggle, .menu-toggle::before { font-family: var(--np-sans,'IBM Plex Sans Condensed'),sans-serif; text-transform: uppercase; letter-spacing: 0.06em; font-size: 13px; color: rgb(232, 236, 244) !important; }
+
+.main-navigation .main-nav ul li a:hover, .main-navigation .main-nav ul li.current-menu-item > a { color: var(--lime) !important; }
+
+.ap-mast a { font-style: italic; text-transform: uppercase; letter-spacing: 0px; font-family: var(--disp) !important; font-weight: 800 !important; color: rgb(255, 255, 255) !important; font-size: 30px !important; }
+
+.ap-mast a span { color: var(--lime) !important; }
+
+h1, h2, h3, .entry-title, .entry-title a { font-family: var(--disp) !important; font-weight: 800 !important; letter-spacing: 0px !important; line-height: 1.02 !important; }
+
+.entry-title, .ap-home-head h1 { text-transform: uppercase; }
+
+.ap-tick { background: var(--n1); box-shadow: 0 0 0 100vmax var(--n1); clip-path: inset(0px -100vmax); overflow: hidden; white-space: nowrap; margin: -20px 0px 28px; padding: 10px 0px; font: 600 14px / 1 "IBM Plex Sans Condensed", sans-serif; text-transform: uppercase; letter-spacing: 0.04em; }
+
+.ap-tick > div { display: inline-block; animation: 38s linear 0s infinite normal none running apTick; }
+
+.ap-tick:hover > div { animation-play-state: paused; }
+
+.ap-tick a { margin-right: 42px; color: rgb(220, 226, 238) !important; text-decoration: none !important; }
+
+.ap-tick a b { color: var(--lime); margin-right: 6px; }
+
+.ap-tick a i { color: rgb(126, 137, 160); font-style: normal; }
+
+@keyframes apTick { 
+  100% { transform: translateX(-50%); }
+}
+
+.ap-home-head h1 { font-size: clamp(30px, 4.6vw, 46px) !important; }
+
+.ap-feat { clip-path: inset(0px -100vmax); position: relative; color: rgb(255, 255, 255); background: var(--n0) !important; box-shadow: 0 0 0 100vmax var(--n0) !important; border: 0px !important; padding: 40px 0px 44px !important; margin: 8px 0px 30px !important; }
+
+.ap-feat::after { content: ""; position: absolute; inset: 0px -100vmax; background: radial-gradient(60% 120% at 85% 0%, rgba(200, 255, 46, 0.16), transparent 60%); pointer-events: none; }
+
+.ap-feat > * { position: relative; z-index: 1; }
+
+.ap-feat h2 { margin: 6px 0px 10px !important; }
+
+.ap-feat h2 a { font-style: italic; text-transform: uppercase; color: rgb(255, 255, 255) !important; font-size: clamp(36px, 6.2vw, 68px) !important; text-decoration: none !important; }
+
+.ap-feat-lead { max-width: 620px; font-size: 17px; color: rgb(182, 192, 210) !important; }
+
+.ap-lbl { display: inline-flex; align-items: center; gap: 8px; font: 700 12px / 1 "IBM Plex Sans Condensed", sans-serif; letter-spacing: 0.14em; text-transform: uppercase; color: var(--lime); }
+
+.ap-lbl::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--lime); animation: 1.6s ease-in-out 0s infinite normal none running apDot; }
+
+@keyframes apDot { 
+  50% { opacity: 0.25; }
+}
+
+.ap-cd { display: flex; gap: 8px; margin: 14px 0px 6px; }
+
+.ap-cd span { background: var(--n2); border-top: 2px solid var(--lime); min-width: 64px; padding: 8px 6px 6px; text-align: center; }
+
+.ap-cd b { display: block; font-style: ; font-variant-ligatures: ; font-variant-caps: ; font-variant-east-asian: ; font-variant-alternates: ; font-variant-position: ; font-variant-emoji: ; font-weight: ; font-stretch: ; font-size: ; line-height: ; font-family: ; font-optical-sizing: ; font-size-adjust: ; font-kerning: ; font-feature-settings: ; font-variation-settings: ; font-language-override: ; color: rgb(255, 255, 255); font-variant-numeric: tabular-nums; }
+
+.ap-cd i { display: block; font: 600 10px / 1.6 "IBM Plex Sans Condensed", sans-serif; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(141, 152, 174); }
+
+.ap-cd .ap-live { font: 800 28px/1 var(--disp); color: var(--lime); text-transform: uppercase; }
+
+.ap-feat a.ap-btn, a.ap-btn { letter-spacing: 0.08em; text-transform: uppercase; display: inline-block; margin-top: 10px; transition: transform 0.15s, box-shadow 0.15s; background: var(--lime) !important; color: var(--n0) !important; border: 0px !important; border-radius: 4px !important; font: 700 14px / 1 "IBM Plex Sans Condensed", sans-serif !important; padding: 16px 24px !important; }
+
+a.ap-btn:hover { transform: translateY(-2px); box-shadow: rgba(200, 255, 46, 0.35) 0px 8px 24px; }
+
+.ap-spon { display: flex; align-items: center; gap: 12px; margin-top: 22px; padding: 10px 14px; border: 1px dashed rgb(58, 71, 102); font: 600 12px / 1.2 "IBM Plex Sans Condensed", sans-serif; letter-spacing: 0.1em; text-transform: uppercase; max-width: 420px; color: rgb(154, 165, 186) !important; text-decoration: none !important; }
+
+.ap-spon b { color: rgb(255, 255, 255); letter-spacing: 0.04em; }
+
+.ap-spon:hover { border-color: var(--lime); }
+
+.single .ap-spon { border-color: rgb(201, 195, 180); margin: 6px 0px 26px; color: var(--mute) !important; }
+
+.single .ap-spon b { color: var(--ink); }
+
+.ap-how { border-top: 0px !important; border-right: 0px !important; border-bottom: 0px !important; border-image: none !important; border-left: 3px solid var(--lime) !important; background: rgb(255, 255, 255) !important; padding: 10px 14px !important; }
+
+.ap-how span { background: var(--n0) !important; color: var(--lime) !important; border-radius: 2px !important; }
+
+.ap-day-bar span { display: inline-block; background: var(--n0); padding: 6px 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--lime) !important; font: 700 13px / 1 "IBM Plex Sans Condensed", sans-serif !important; }
+
+.ap-row { transition: background 0.15s, box-shadow 0.15s; }
+
+.ap-row:hover { box-shadow: inset 4px 0 0 var(--lime); background: rgb(255, 255, 255) !important; }
+
+.ap-time b { color: var(--ink); font: 800 30px/1 var(--disp) !important; }
+
+.ap-teams > span:not(.ap-meta) { text-transform: uppercase; letter-spacing: 0.01em; font-family: var(--disp) !important; font-weight: 700 !important; font-size: 21px !important; }
+
+.ap-chip { border-radius: 2px !important; font-style: normal !important; }
+
+.ap-chip[class*="conf"], .ap-chip.ap-yes { background: var(--lime) !important; color: var(--n0) !important; border-color: var(--lime) !important; }
+
+.ap-latest h2, .home .ap-latest + * { font-size: 34px !important; }
+
+.blog .inside-article, .archive .inside-article, .home .inside-article { background: none !important; }
+
+.ap-band { background: var(--n0) !important; color: rgb(255, 255, 255) !important; border-right: 0px !important; border-bottom: 0px !important; border-left: 0px !important; border-image: none !important; border-top: 4px solid var(--lime) !important; padding: 26px 18px !important; }
+
+.ap-band * { color: inherit; }
+
+.ap-band [class*="comp"], .ap-band > :first-child { color: var(--lime) !important; }
+
+.ap-band b, .ap-band strong, .ap-band [class*="time"] { font-family: var(--disp) !important; font-weight: 800 !important; }
+
+.ap-band [class*="team"] { text-transform: uppercase; font-family: var(--disp) !important; font-weight: 800 !important; font-size: clamp(20px, 3vw, 30px) !important; }
+
+.ap-band small, .ap-band [class*="venue"] { color: rgb(154, 165, 186) !important; }
+
+.ap-band .ap-chip { border-color: var(--lime) !important; color: var(--lime) !important; }
+
+.ap-seg { background: var(--n0) !important; border: 0px !important; border-radius: 4px !important; padding: 4px !important; }
+
+.ap-seg button { letter-spacing: 0.08em; color: rgb(182, 192, 210) !important; border-radius: 3px !important; font-family: "IBM Plex Sans Condensed", sans-serif !important; }
+
+.ap-seg button[aria-pressed="true"], .ap-seg button[aria-selected="true"], .ap-seg button.is-on, .ap-seg button.on, .ap-seg button.active { background: var(--lime) !important; color: var(--n0) !important; }
+
+.ap-pitch { box-shadow: rgba(10, 15, 28, 0.25) 0px 18px 40px; }
+
+.ap-dato { background: var(--n0) !important; color: rgb(232, 236, 244) !important; border-top: 0px !important; border-right: 0px !important; border-bottom: 0px !important; border-image: none !important; border-left: 4px solid var(--lime) !important; padding: 20px 22px !important; }
+
+.ap-dato * { color: inherit; }
+
+.ap-dato h2, .ap-dato h3, .ap-dato strong:first-child, .ap-dato > p:first-child { color: var(--lime) !important; }
+
+.ap-dato p { font-family: var(--np-serif,'Newsreader'),Georgia,serif !important; font-size: 18px; }
+
+.single .entry-content h2 { text-transform: uppercase; font-size: 30px !important; }
+
+.site-info, .site-footer { border-top: 3px solid var(--lime); background: var(--n0) !important; color: rgb(139, 149, 168) !important; }
+
+@media (max-width: 600px) {
+  .ap-cd span { min-width: 54px; }
+  .ap-cd b { font-size: 28px; }
+  .ap-feat { padding: 30px 0px 34px !important; }
+  .ap-tick { margin-top: -12px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ap-tick > div, .ap-lbl::before { animation: auto ease 0s 1 normal none running none; }
+  .ap-tick { overflow-x: auto; }
+}
+
+html, body { overflow-x: clip; }
+
+body .ap-feat h2, body .ap-feat h2 a, body .ap-home-head h1, body .ap-latest, body .ap-latest h2, body h1.entry-title, body h2.entry-title a, body .ap-dato h2, body .ap-dato h3, body .ap-dato p:first-child strong { font-family: var(--disp) !important; font-weight: 800 !important; }
+
+body .ap-feat h2 a { font-style: italic !important; letter-spacing: -0.005em !important; }
+
+body .ap-latest, body h2.entry-title a { text-transform: uppercase; }
+
+body .ap-band .ap-band-team b, body .ap-band .ap-band-team { color: rgb(255, 255, 255) !important; }
+
+body .ap-band .ap-band-team b { font-size: clamp(20px, 3vw, 30px) !important; text-transform: uppercase; }
+
+body .ap-band .ap-band-time b { color: var(--lime) !important; font-size: 52px !important; }
+
+body .ap-day-bar { border: 0px !important; background: none !important; }
+
+body .ap-day-bar span { background: var(--n0) !important; color: var(--lime) !important; font-family: "IBM Plex Sans Condensed", sans-serif !important; font-style: normal !important; }
+
+body .ap-tick { margin-top: 0px; }
+
+body .ap-tick { width: 100vw; padding: 11px 0px; margin-left: calc(50% - 50vw) !important; box-shadow: none !important; clip-path: none !important; }
+
+body .ap-feat a.ap-btn, body .ap-feat a.ap-btn:visited, body .ap-feat a.ap-btn:hover, body a.ap-btn, body a.ap-btn:visited { color: rgb(10, 15, 28) !important; -webkit-text-fill-color: rgb(10, 15, 28); }
+
+::selection { background: rgb(200, 255, 46); color: rgb(10, 15, 28); }
+
+:focus-visible { outline-offset: 3px; outline: 2px solid currentcolor !important; }
+
+body .site-header { border-bottom: 0px !important; }
+
+body .ap-tick { background: rgb(200, 255, 46) !important; padding: 10px 0px !important; margin: 0px 0px 0px calc(50% - 50vw) !important; font-size: 14px !important; }
+
+body .ap-tick a { font-weight: 600; color: rgb(10, 15, 28) !important; margin-right: 0px !important; }
+
+body .ap-tick a::after { content: ""; display: inline-block; width: 5px; height: 5px; border-radius: 50%; background: rgb(10, 15, 28); opacity: 0.45; margin: 0px 22px; vertical-align: middle; }
+
+body .ap-tick a b { font-weight: 800; margin-right: 8px; color: rgb(10, 15, 28) !important; }
+
+body .ap-tick a i { margin: 0px 3px; color: rgb(51, 65, 15) !important; }
+
+body .ap-home-head { clip-path: inset(0px -100vmax); background: rgb(10, 15, 28) !important; box-shadow: rgb(10, 15, 28) 0px 0px 0px 100vmax !important; margin: 0px !important; padding: 30px 0px 4px !important; border: 0px !important; }
+
+body .ap-home-head * { border: 0px !important; }
+
+body .ap-home-head h1 { color: rgb(255, 255, 255) !important; font-size: clamp(26px, 3.4vw, 38px) !important; margin: 0px 0px 6px !important; }
+
+body .ap-home-head p { color: rgb(174, 184, 202) !important; margin: 0px !important; }
+
+body .ap-feat { margin: 0px 0px 34px !important; padding: 26px 0px 46px !important; }
+
+body .ap-feat::after { display: none !important; }
+
+.ap-lbl { display: none !important; }
+
+.ap-cdw { display: flex; align-items: center; flex-wrap: wrap; gap: 14px; margin: 0px 0px 20px; }
+
+.ap-cd-t { font: 600 13px / 1 "IBM Plex Sans Condensed", sans-serif; letter-spacing: 0.12em; text-transform: uppercase; color: rgb(201, 209, 223); }
+
+body .ap-cd { margin: 0px !important; }
+
+body .ap-cd span { border-radius: 4px; border: 1px solid rgb(42, 55, 86) !important; background: rgb(20, 30, 51) !important; }
+
+body .ap-cd i { color: rgb(174, 184, 202) !important; }
+
+body .ap-feat-lead { color: rgb(194, 202, 218) !important; line-height: 1.55; }
+
+body a.ap-btn:hover { box-shadow: rgba(0, 0, 0, 0.35) 0px 6px 16px !important; }
+
+body .ap-spon { border-radius: 4px; justify-content: space-between; max-width: 360px; border: 1px solid rgb(42, 55, 86) !important; padding: 12px 16px !important; margin-top: 24px !important; }
+
+body .ap-spon span { color: rgb(201, 209, 223); }
+
+body .ap-spon:hover { border-color: rgb(200, 255, 46) !important; }
+
+body.single .ap-spon { max-width: 100%; border-color: rgb(207, 201, 187) !important; }
+
+body.single .ap-spon span { color: rgb(74, 82, 98); }
+
+body .ap-how { border-radius: 4px; border: 1px solid rgb(221, 216, 204) !important; }
+
+body .ap-day-bar span { border-radius: 3px; }
+
+body .ap-row:hover { box-shadow: none !important; background: rgb(255, 255, 255) !important; }
+
+body .ap-band { border-top: 0px !important; border-radius: 4px !important; }
+
+body .ap-band .ap-kicker { color: rgb(200, 255, 46) !important; }
+
+body .ap-dato { border-left: 0px !important; border-radius: 4px !important; }
+
+body .ap-seg { border-radius: 6px !important; }
+
+@media (max-width: 600px) {
+  body .ap-cdw { gap: 10px; }
+  body .ap-cd-t { width: 100%; }
+}
+
+body .ap-home-head { margin-bottom: -14px !important; padding-bottom: 14px !important; }
+
+body.home .site-main, body.blog .site-main, body.archive .site-main { grid-template-columns: repeat(2, minmax(0px, 1fr)) !important; column-gap: 32px !important; }
+
+body .site-main > .ap-home, body .site-main > .ap-latest, body .site-main > .paging-navigation, body .site-main > nav { grid-column: 1 / -1; }
+
+@media (max-width: 760px) {
+  body.home .site-main, body.blog .site-main, body.archive .site-main { grid-template-columns: minmax(0px, 1fr) !important; }
+}
+
+body .ap-day-bar span { transform: none !important; font-style: normal !important; }
+
+html body div.ap-tick, html body .site-main div.ap-tick, html body .site-content div.ap-tick { background: rgb(200, 255, 46) !important; }
+
+html body div.ap-tick { margin-top: -20px !important; }
+
+html body div.ap-tick { margin: -20px 0px !important; width: 100vw !important; max-width: none !important; }
+
+html body div.ap-tick { margin-bottom: -40px !important; }
+
+html body div.ap-tick { margin-bottom: -20px !important; }
+
+html body .ap-home-head { margin-top: -20px !important; padding-top: 50px !important; }
+
+html body .entry-content p, html body .entry-content li, html body .ap-lead, html body .ap-feat-lead, html body .ap-dato p, html body .entry-summary p { font-weight: 400; font-optical-sizing: auto; font-family: "Source Serif 4", Georgia, serif !important; line-height: 1.6 !important; }
+
+html body .entry-content p, html body .entry-content li { font-size: 18px !important; }
+
+html body .ap-lead { font-size: 20px !important; font-weight: 600 !important; line-height: 1.45 !important; }
+
+html body .entry-content strong, html body .entry-content b { font-weight: 600; }
+
+@media (max-width: 600px) {
+  html body .entry-content p, html body .entry-content li { font-size: 17px !important; }
+}
+
+html body .ap-band .ap-kicker { letter-spacing: 0.14em; text-transform: uppercase; font: 700 13px / 1 "IBM Plex Sans Condensed", sans-serif !important; }
+
+html body .ap-band small, html body .ap-band span:not(.ap-chip) { color: rgb(182, 192, 210) !important; }
