@@ -499,3 +499,19 @@ html body .ap-foot-links a { color: #C8FF2E !important; text-decoration: none; }
 html body .ap-foot-links a:hover { text-decoration: underline; }
 @media (max-width: 600px) { html body .ap-foot-links { display: block; margin: 6px 0 0; } }
 html body .ap-band .ap-chip[class*=conf], html body .ap-band .ap-chip.ap-yes { background: #C8FF2E !important; color: #0A0F1C !important; border-color: #C8FF2E !important; }
+
+/* 27/12: páginas fijas por equipo (/alineacion/equipo/) */
+html body .ap-eq-next { margin: 10px 0 30px; padding: 22px; background: #0A0F1C; color: #FFFFFF; border-radius: 4px; }
+html body .ap-eq-when { margin: 0 0 6px; font: 600 13px/1 'IBM Plex Sans Condensed', sans-serif; letter-spacing: .12em; text-transform: uppercase; color: #C9D1DF !important; }
+html body .ap-eq-match { margin: 0 0 16px !important; font-size: clamp(26px, 4vw, 38px) !important; }
+html body .ap-eq-match a { color: #FFFFFF !important; text-decoration: none; }
+html body .ap-eq-xi-h { margin: 0 0 10px !important; color: #C8FF2E !important; font-size: 22px !important; text-transform: uppercase; }
+html body .ap-eq-xi-h span { margin-left: 8px; color: #C9D1DF; font: 500 15px/1 'IBM Plex Sans Condensed', sans-serif; text-transform: none; }
+html body .ap-eq-xi { columns: 2; column-gap: 28px; margin: 0 0 18px 1.2em !important; padding: 0; color: #FFFFFF; font: 500 17px/1.6 'IBM Plex Sans Condensed', sans-serif; }
+html body .ap-eq-xi li { color: #FFFFFF !important; break-inside: avoid; }
+html body .ap-eq-list { list-style: none; margin: 0 0 24px; padding: 0; }
+html body .ap-eq-list li { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-bottom: 1px solid #DDD8CC; font-family: 'IBM Plex Sans Condensed', sans-serif; }
+html body .ap-eq-list li span { color: #4A5262; white-space: nowrap; }
+html body .ap-eq-index { columns: 2; column-gap: 28px; font: 600 18px/1.9 'IBM Plex Sans Condensed', sans-serif; }
+html body .ap-eq-links { margin: 26px 0 0; padding: 14px 16px; border: 1px solid #CFC9BB; border-radius: 4px; font: 600 15px/1.5 'IBM Plex Sans Condensed', sans-serif; }
+@media (max-width: 600px) { html body .ap-eq-xi, html body .ap-eq-index { columns: 1; } }
