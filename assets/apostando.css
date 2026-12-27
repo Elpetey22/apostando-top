@@ -515,3 +515,12 @@ html body .ap-eq-list li span { color: #4A5262; white-space: nowrap; }
 html body .ap-eq-index { columns: 2; column-gap: 28px; font: 600 18px/1.9 'IBM Plex Sans Condensed', sans-serif; }
 html body .ap-eq-links { margin: 26px 0 0; padding: 14px 16px; border: 1px solid #CFC9BB; border-radius: 4px; font: 600 15px/1.5 'IBM Plex Sans Condensed', sans-serif; }
 @media (max-width: 600px) { html body .ap-eq-xi, html body .ap-eq-index { columns: 1; } }
+
+/* Afiliados */
+html body .ap-afil { margin: 22px 0; }
+html body .ap-afil a { display: flex; align-items: center; gap: 14px; padding: 16px 18px; background: #0A0F1C; border: 1px solid #2A3756; border-radius: 4px; color: #FFFFFF !important; text-decoration: none; font: 600 17px/1.35 'IBM Plex Sans Condensed', sans-serif; }
+html body .ap-afil a:hover { border-color: #C8FF2E; }
+html body .ap-afil-k { flex: 0 0 auto; padding: 4px 8px; border: 1px solid #C9D1DF; border-radius: 3px; color: #C9D1DF; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; }
+html body .ap-afil b { flex: 1; }
+html body .ap-afil i { font-style: normal; color: #C8FF2E; font-size: 22px; }
+html body .ap-afil-legal { margin: 6px 0 0 !important; font: 500 13px/1.4 'IBM Plex Sans Condensed', sans-serif !important; color: #4A5262 !important; }

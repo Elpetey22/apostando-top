@@ -24,3 +24,24 @@ if(rows.length){
   if(h&&home){var tk=document.createElement('div'); tk.className='ap-tick'; tk.setAttribute('aria-hidden','true'); tk.innerHTML='<div>'+h+h+h+h+'</div>'; home.parentNode.insertBefore(tk,home); var fx=function(){tk.style.transform='none'; var l=tk.getBoundingClientRect().left; tk.style.transform='translateX('+(-l)+'px)';}; fx(); window.addEventListener('resize',fx);}
 }
 })();
+
+/* Afiliados por región (assets/afiliados.json). Solo en previas, nunca en portugués ni desde Brasil. */
+(function () {
+  var lang = (document.documentElement.lang || 'es').slice(0, 2);
+  if (lang === 'pt' || !document.body.classList.contains('single-post')) return;
+  var tz = ''; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+  if (!tz || /^America\/(Sao_Paulo|Bahia|Fortaleza|Recife|Belem|Manaus|Cuiaba|Campo_Grande|Porto_Velho|Boa_Vista|Rio_Branco|Araguaina|Maceio|Noronha|Santarem|Eirunepe)/.test(tz)) return;
+  fetch('https://cdn.jsdelivr.net/gh/Elpetey22/apostando-top@main/assets/afiliados.json').then(function (r) { return r.json(); }).then(function (cfg) {
+    var reg = null, rs = cfg.regiones || {};
+    Object.keys(rs).forEach(function (k) { var x = rs[k]; if (x.enabled && x.url && x.zonas.some(function (z) { return tz.indexOf(z) === 0; })) reg = x; });
+    if (!reg) return;
+    var anchor = document.querySelector('.ap-dato') || document.querySelector('.ap-sources');
+    if (!anchor) return;
+    var box = document.createElement('aside'); box.className = 'ap-afil';
+    var a = document.createElement('a'); a.href = reg.url; a.rel = 'sponsored nofollow noopener'; a.target = '_blank';
+    a.innerHTML = '<span class="ap-afil-k">Publicidad' + (reg.marca ? ' · ' + reg.marca : '') + '</span><b></b><i>→</i>';
+    a.querySelector('b').textContent = reg.texto;
+    var lg = document.createElement('p'); lg.className = 'ap-afil-legal'; lg.textContent = reg.legal;
+    box.appendChild(a); box.appendChild(lg); anchor.parentNode.insertBefore(box, anchor);
+  }).catch(function () {});
+})();

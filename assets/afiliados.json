@@ -1,0 +1,8 @@
+{
+  "_ayuda": "Ofertas de afiliados por región. Cada región se activa poniendo enabled en true y completando url (el link de afiliado que da el programa). Nunca Brasil ni páginas en portugués. La región sale de la zona horaria del navegador del lector.",
+  "regiones": {
+    "ar": { "enabled": false, "zonas": ["America/Argentina/"], "marca": "", "url": "", "texto": "Mirá las cuotas de este partido en una casa con licencia en tu provincia", "legal": "+18 · Solo para residentes de las jurisdicciones donde el operador tiene licencia · Jugá con responsabilidad" },
+    "uk": { "enabled": false, "zonas": ["Europe/London"], "marca": "", "url": "", "texto": "See the odds for this match at a UKGC-licensed bookmaker", "legal": "18+ · BeGambleAware.org · T&Cs apply" },
+    "es": { "enabled": false, "zonas": ["Europe/Madrid", "Atlantic/Canary"], "marca": "", "url": "", "texto": "Consulta las cuotas de este partido en un operador con licencia en España", "legal": "+18 · Juega con responsabilidad · jugarbien.es" }
+  }
+}
