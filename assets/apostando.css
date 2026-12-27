@@ -498,3 +498,4 @@ html body .ap-foot-links { display: inline-block; margin-left: 10px; }
 html body .ap-foot-links a { color: #C8FF2E !important; text-decoration: none; }
 html body .ap-foot-links a:hover { text-decoration: underline; }
 @media (max-width: 600px) { html body .ap-foot-links { display: block; margin: 6px 0 0; } }
+html body .ap-band .ap-chip[class*=conf], html body .ap-band .ap-chip.ap-yes { background: #C8FF2E !important; color: #0A0F1C !important; border-color: #C8FF2E !important; }
